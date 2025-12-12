@@ -74,6 +74,8 @@ namespace CoreAPIForVB.Controllers
         //Todo: Ödev softDelete operasyonu
 
 
+        //Todo : Cors
+
         //Eger asagıdaki sistemde FromBody prefix'i koymazsanız dıs kaynaklar (Angular,React gibi yapılar) bu metottaki parametreye veri gönderemez
 
         [HttpDelete]    //api/Category

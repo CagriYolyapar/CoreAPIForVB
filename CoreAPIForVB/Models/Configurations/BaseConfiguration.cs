@@ -6,7 +6,7 @@ namespace CoreAPIForVB.Models.Configurations
 {
     public abstract class BaseConfiguration<T> : IEntityTypeConfiguration<T> where T : BaseEntity
     {
-        public void Configure(EntityTypeBuilder<T> builder)
+        public virtual void Configure(EntityTypeBuilder<T> builder)
         {
            //Ortak Ayarlamalar burada yapılır
         }
